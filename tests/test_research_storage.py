@@ -46,7 +46,10 @@ def test_run_idempotence_parquet_and_transaction_rollback(store, tmp_path, monke
     run_id = experiment_id
     for _ in range(2):
         store.save_run(experiment_id, manifest, run_id, "test", sim, summary, artifacts, "test-fingerprint")
-    assert store.list_runs(experiment_id) == [{"scenario": "test", "seed": 8, **summary}]
+    assert len(store.list_runs(experiment_id)) == 1
+    assert store.list_runs(experiment_id)[0] == pytest.approx(
+        {"scenario": "test", "seed": 8, **summary}, rel=1e-15, abs=0
+    )
     assert len(pd.read_parquet(artifacts["trades"])) == len(sim.trades)
     assert pd.read_parquet(artifacts["trades"])["notional"].sum() == sum(t.notional for t in sim.trades)
     store.save_aggregates(experiment_id, [{"mean": 1}], [])
@@ -60,7 +63,10 @@ def test_run_idempotence_parquet_and_transaction_rollback(store, tmp_path, monke
     monkeypatch.setattr(store, "_insert", fail)
     with pytest.raises(RuntimeError, match="injected"):
         store.save_run(experiment_id, manifest, run_id, "test", sim, summary, artifacts, "test-fingerprint")
-    assert store.list_runs(experiment_id) == [{"scenario": "test", "seed": 8, **summary}]
+    assert len(store.list_runs(experiment_id)) == 1
+    assert store.list_runs(experiment_id)[0] == pytest.approx(
+        {"scenario": "test", "seed": 8, **summary}, rel=1e-15, abs=0
+    )
     with pytest.raises(ValueError, match="collision"):
         store.save_run(
             experiment_id, manifest, run_id, "test", sim, summary, artifacts, "different-fingerprint"

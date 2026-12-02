@@ -22,3 +22,5 @@ python -m streamlit run app.py --server.address 127.0.0.1
 ```
 
 Select **python** as the engine. See the [technical guide](TECHNICAL.md) for the OCaml build, pilot commands and archived evidence. [Economic and experimental limitations](docs/LIMITATIONS.md).
+
+The project code is available under the [MIT License](LICENSE).

@@ -1,0 +1,5 @@
+-r requirements.txt
+pyarrow>=17,<27
+matplotlib>=3.10,<4
+PyMySQL[rsa]>=1.1,<2
+ruff>=0.14,<1

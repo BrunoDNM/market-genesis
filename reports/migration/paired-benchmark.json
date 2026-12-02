@@ -1,0 +1,98 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "source_sha256": "26ec898da1c4bd49545f1eb39a61bac4d92450fd7a16d807ee4d7007be00e2da",
+  "seed": 8731,
+  "repetitions": 7,
+  "engines": [
+    "rust-reference",
+    "ocaml"
+  ],
+  "scope": "Matching through public Python API, in-process native JSON deltas, event logging enabled; no accounting, agents or IO in timed region",
+  "workloads": [
+    {
+      "name": "shallow",
+      "initial_levels_per_side": 10,
+      "commands": 5020,
+      "command_sha256": "0f0daf27b3db150c5d74aefc3eec31a48829fe886ca22a2b03577b3ba2316f08",
+      "equivalence_sha256": "0b7c9d8a8caf4215a5b4822cecd1ce3f9c268225a3e3d0f49f02890e42b51a76",
+      "seconds": {
+        "rust-reference": [
+          0.090570542,
+          0.085373875,
+          0.086941583,
+          0.088505209,
+          0.087592083,
+          0.082437875,
+          0.082431208
+        ],
+        "ocaml": [
+          0.089643375,
+          0.087019417,
+          0.085694,
+          0.083093583,
+          0.088545708,
+          0.081649208,
+          0.081213583
+        ]
+      },
+      "median_seconds": {
+        "rust-reference": 0.086941583,
+        "ocaml": 0.085694
+      },
+      "paired_speedup_definition": "rust-reference seconds / ocaml seconds",
+      "paired_speedup": {
+        "n": 7,
+        "mean": 1.0121429243924909,
+        "ci_low": 0.9959223973685211,
+        "ci_high": 1.0308140497632112
+      },
+      "ops_per_second": {
+        "rust-reference": 57739.9194583333,
+        "ocaml": 58580.53072560506
+      }
+    },
+    {
+      "name": "deep",
+      "initial_levels_per_side": 1000,
+      "commands": 7000,
+      "command_sha256": "88bfef27b02c6102a1177aaa954fa0a0262427efff3b4f5e1f8610a64dc29f55",
+      "equivalence_sha256": "e81b83298eaa9ba5a6be7fbad51ebb06d7dbb70ffa9c35268a8d0dd0df9097a2",
+      "seconds": {
+        "rust-reference": [
+          0.112251542,
+          0.115865709,
+          0.110432916,
+          0.116251916,
+          0.110920833,
+          0.114558542,
+          0.112661083
+        ],
+        "ocaml": [
+          0.117559416,
+          0.116094,
+          0.111770958,
+          0.116133459,
+          0.11861975,
+          0.113078084,
+          0.121396417
+        ]
+      },
+      "median_seconds": {
+        "rust-reference": 0.112661083,
+        "ocaml": 0.116133459
+      },
+      "paired_speedup_definition": "rust-reference seconds / ocaml seconds",
+      "paired_speedup": {
+        "n": 7,
+        "mean": 0.9740232575570132,
+        "ci_low": 0.9481397804720548,
+        "ci_high": 0.9962208522880133
+      },
+      "ops_per_second": {
+        "rust-reference": 62133.25678752796,
+        "ocaml": 60275.48012670492
+      }
+    }
+  ]
+}

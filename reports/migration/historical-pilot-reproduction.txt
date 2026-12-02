@@ -1,0 +1,14 @@
+zi_only: ocaml matches persisted rust episode exactly
+trend_02: ocaml matches persisted rust episode exactly
+trend_04: ocaml matches persisted rust episode exactly
+trend_08: ocaml matches persisted rust episode exactly
+makers_02: ocaml matches persisted rust episode exactly
+makers_04: ocaml matches persisted rust episode exactly
+fundamental_control: ocaml matches persisted rust episode exactly
+negative_shock: ocaml matches persisted rust episode exactly
+latency_03: ocaml matches persisted rust episode exactly
+latency_08: ocaml matches persisted rust episode exactly
+low_liquidity: ocaml matches persisted rust episode exactly
+trend_rate_0.5: ocaml matches persisted rust episode exactly
+trend_rate_2.0: ocaml matches persisted rust episode exactly
+noise_04: ocaml matches persisted rust episode exactly

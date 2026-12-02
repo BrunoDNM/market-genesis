@@ -1,0 +1,10 @@
+sh scripts/dev.sh python -c 'from market_genesis_ocaml import Book; Book().check_invariants()'
+sh scripts/dev.sh python -m pytest -q
+........................................................................ [ 61%]
+..............................................                           [100%]
+118 passed in 36.71s
+sh scripts/ocaml.sh dune runtest
+sh scripts/dev.sh python -m ruff check src tests scripts market_genesis_native setup.py market_genesis_ocaml.py market_genesis_rust.py app.py
+All checks passed!
+sh scripts/dev.sh python -m ruff format --check src tests scripts market_genesis_native setup.py market_genesis_ocaml.py market_genesis_rust.py app.py
+33 files already formatted

@@ -1,0 +1,351 @@
+{
+  "inventory": [
+    ".github/workflows/tests.yml",
+    ".gitignore",
+    ".streamlit/config.toml",
+    "MANIFEST.in",
+    "MIGRATION_PLAN.md",
+    "MIGRATION_REPORT.md",
+    "Makefile",
+    "README.md",
+    "app.py",
+    "docs/ARCHITECTURE.md",
+    "docs/AUDIT.md",
+    "docs/ECONOMIC_RULES.md",
+    "docs/EXPERIMENT_PROTOCOL.md",
+    "docs/LIMITATIONS.md",
+    "docs/README_RUST_original.md",
+    "docs/VALIDATION.md",
+    "market_genesis_native/__init__.py",
+    "market_genesis_native/libmarket_genesis_ocaml.so",
+    "market_genesis_native/ocaml_build.json",
+    "market_genesis_ocaml.py",
+    "market_genesis_rust.py",
+    "ocaml/bridge.ml",
+    "ocaml/dune",
+    "ocaml/dune-project",
+    "ocaml/ffi.c",
+    "ocaml/lib/book.ml",
+    "ocaml/lib/book.mli",
+    "ocaml/lib/domain.ml",
+    "ocaml/lib/domain.mli",
+    "ocaml/lib/dune",
+    "ocaml/market_genesis_engine.install",
+    "ocaml/market_genesis_engine.opam",
+    "ocaml/market_genesis_engine.opam.locked",
+    "ocaml/test/dune",
+    "ocaml/test/test_book.ml",
+    "pyproject.toml",
+    "requirements-lock.txt",
+    "requirements-research.txt",
+    "requirements.txt",
+    "scripts/build_ocaml.py",
+    "scripts/dev.sh",
+    "scripts/export_mysql_snapshot.py",
+    "scripts/migration_benchmark.py",
+    "scripts/ocaml.sh",
+    "scripts/rust_reference.py",
+    "scripts/verify_native_reference.py",
+    "scripts/verify_reproduction.py",
+    "setup.py",
+    "sql/research.sql",
+    "src/__init__.py",
+    "src/agents.py",
+    "src/backends.py",
+    "src/benchmark.py",
+    "src/exchange.py",
+    "src/experiments.py",
+    "src/metrics.py",
+    "src/ocaml_native.py",
+    "src/order_book.py",
+    "src/research_metrics.py",
+    "src/research_storage.py",
+    "src/research_ui.py",
+    "src/simulation.py",
+    "src/storage.py",
+    "tests/test_dashboard.py",
+    "tests/test_exchange.py",
+    "tests/test_ocaml_migration.py",
+    "tests/test_order_book.py",
+    "tests/test_research_engine.py",
+    "tests/test_research_storage.py",
+    "tests/test_simulation.py",
+    "tests/test_storage_metrics.py"
+  ],
+  "source_sha256": {
+    "market_genesis_rust.py": "322aaf225196fa12e754007d4aa32dc8222ba4771c60a819d425b6aca3e250fd",
+    "requirements.txt": "d676bd4d60deda043bd6499ba2e88a45cb04db4bc89e8492be3a6731cfb39b01",
+    "Makefile": "d7f3e278182c6af8ff5cd299dde7e26dc9e2ba03bc5c94f29df6210f6810aebf",
+    "requirements-research.txt": "5900e2d63336e4a0883a1d1afe23e901a4f6d8b65a1eaaac97800b920af6135e",
+    "pyproject.toml": "00bf0572d91eff4d78f5df38ceaab81e97d2573529aa13d1049aa25ae2f3c6e9",
+    "MANIFEST.in": "0afb320a4e7456ef3d9927d250a8767a48b2762d1093848d9a15df101baf9bf7",
+    "MIGRATION_PLAN.md": "317f8304b77121037f7e779672877c3584524cbe580e75b8861be4417999de4e",
+    "README.md": "552fa054236943745232a27b5bd471740aca66ac15701aa95c207b92f3686ad6",
+    "market_genesis_ocaml.py": "759755095777239702d6d4892bb6fc465a5a84579c324290ac8acc7e0d96ea45",
+    "setup.py": "28b5eac548b601d621de9b6ed7d3f46a4e58912ab60b25faaa9527a4b3621a0a",
+    ".gitignore": "5a9a84f083834e10541ec2745334b6972365d6ea9ef3c51cce0dcfd6ce057de6",
+    "app.py": "16eb78f1daf18a7e2d03719824bc3faa47b2251449da2afe60cae0cbb637df3f",
+    "requirements-lock.txt": "68254dfe1c142415f551be199b1cc8cb3c287088322f2a31014a8e977f23d0f9",
+    "MIGRATION_REPORT.md": "ce6e2172824838c84626c3607f161fba0962569530ffeed523a25eceab9d3ff8",
+    ".github/workflows/tests.yml": "d28524ad7210ed0ebf99c9093bf2514d8733ddc878d030e1b1ce7868425d7d90",
+    ".streamlit/config.toml": "bc1162e57c1bf87733e38e1846445e57b69f7a3e66b692babde0b8eef86d979d",
+    "docs/ECONOMIC_RULES.md": "7f2e6a3d669b1889310af98647dcfb25918e28ac73c3f01d7ecf8d9f0e69d691",
+    "docs/ARCHITECTURE.md": "7f2766bd26617978c7913a5f43fbb46d8655a20f2f8255e6720e70bb0d7ebb71",
+    "docs/LIMITATIONS.md": "ce339c46f0a6225cb06a6a67229faf916814451a68c412b474ae44270d3e0012",
+    "docs/VALIDATION.md": "30f181ca176452b5602f8e9b8fe6b7c53fb15351fd99981e77aa43c8d4f32b98",
+    "docs/AUDIT.md": "d23b3d95215036e4d67db46e84c4da9f2f0e2816104eb68750777da8bcecbf51",
+    "docs/README_RUST_original.md": "bd734931213a83dab5e2cb9f52aa0a983f217a5cd63e7b522798b1f0e8468e9e",
+    "docs/EXPERIMENT_PROTOCOL.md": "edd07b742b0b2dbc9fbd750434c8c584faa399b111a8c17c7ca1ab846b1a9c6c",
+    "market_genesis_native/__init__.py": "16a1596d21e684af4b20487f3659ef22bf6e2202462914555855b03266d0349f",
+    "ocaml/dune": "860096670f7f0d0754a42083d67b21b521f3b4c3390389ba92d9d5fc60341d1e",
+    "ocaml/ffi.c": "b93e3f6af4cb61b7fa7c75f5c4bea92d7c0c33cd05f9e13561e977a46c7f823a",
+    "ocaml/dune-project": "eb309f58ae4dcc53c2d45a33fbdcf868d2e1943e26a4a2095ab84e5a610766b3",
+    "ocaml/market_genesis_engine.opam": "258f93b7ad0ce9f0dcda81023f686a872160eab21aca19eb2f3436ee36f475ec",
+    "ocaml/market_genesis_engine.opam.locked": "8ec02f10c6b1ec99a366fcbf2e10c6a2ed261bb4d4f7e1ee92394896097bf45a",
+    "ocaml/bridge.ml": "4e842569fbae1bcb74541fdad9ca624500ab26572ba51cc2d00d303772e29aba",
+    "ocaml/lib/book.ml": "5a15688a7ad77537fea9501d13307693cbe19ab373f4f3807353922341fddac8",
+    "ocaml/lib/book.mli": "c87a713154c33ff2fa39d57f8a338cb5b44df802b65afabd04aa5b11e5e9226a",
+    "ocaml/lib/domain.mli": "351fc5ad012d926e519223912617e28c26d95ff79d6cab9f17387c6f87cbb10f",
+    "ocaml/lib/dune": "bf153f004b66f2e896d29ddbddeba7b5ec038c795691879e448d3d82b95f6919",
+    "ocaml/lib/domain.ml": "ed56921fcad339c2c0155a3620ada05e8fdd09fa83a8cfd2057978c6680ef2c8",
+    "ocaml/test/test_book.ml": "0e2244dcc19152a757bfcf884c739b19e442940dd799841bab17ff1b81124311",
+    "ocaml/test/dune": "1acb93199ce104385d9a78f4a868a4e1128dfc16c9e3303f974f53695f859b07",
+    "scripts/build_ocaml.py": "7bdc066fc86ef7668a2cd3a0c8cbc059eb30a67ef6bdbef543e6f271715d7856",
+    "scripts/dev.sh": "3d6c488f7b06c989567e54cf58dbb412928708d9f221f911ce046d45d374841a",
+    "scripts/export_mysql_snapshot.py": "b2e13cd771173fc7af9de3ff2d7f4ef1c9380b155c245ef94fb853f8e41da4b1",
+    "scripts/verify_native_reference.py": "f52b931284af5ce91dcd46d56c1c88b0675e4f30ca91cc77173165a24d465a69",
+    "scripts/migration_benchmark.py": "88c9f3e5597298a4694404499d3b11b244b5a4ad76245ca446e5af38c6a0b288",
+    "scripts/verify_reproduction.py": "3fd249a9524001c47a8f33d18bdf71b1cd7b9e47c2eb5e8bd0038ea813078a06",
+    "scripts/ocaml.sh": "65f4d5fa3d404606be54fc64d698684b3a6a933ca514850f58610da1faf85427",
+    "scripts/rust_reference.py": "89c28d174c72184bcb86118231f760b2ac8efca1d8e7eedb8468671a575cf73c",
+    "sql/research.sql": "4570de610de16e6b3d46cb250a23f6b6b4b123c32a1234358efa300fad543684",
+    "src/simulation.py": "0e0f4e86ee6d66165693b8c58348ae93abb255685f8eb9a2eddca5949eb97aa1",
+    "src/research_metrics.py": "6886c7c3fbbcc417a971956ce5732763aacc3f38cdf36f716a5aef49b7c6c52f",
+    "src/metrics.py": "94e8b15ac2266c7965ed15f48c4b318ffc9e329c1ff60731dacbf5c1b570a379",
+    "src/benchmark.py": "5164c7910a84c5fc3983fc4c56c98bd1ed93383ab714e96cf7785e9a32c9d09c",
+    "src/exchange.py": "5ad9b32384cdcb284904d5dda989d5323782a724920a7bf153130c20eb2948b1",
+    "src/__init__.py": "eefd41af2ce8ded701edb2f519da4b4732c6842ce6f824a040f509f7bd059ea4",
+    "src/agents.py": "f182a407368985f23391eb4ea197664751aa7597582e366c8c66216e954b0ae6",
+    "src/order_book.py": "23ff3cb563311bf429ebf4903550add2148e348c7219105211aebf599d9d38f8",
+    "src/backends.py": "39bdd210c8f0f69419d30380cf2d4954e3e77525f56f0d3b340ef93d3badc8a2",
+    "src/experiments.py": "22c1613a2f41d5f49cf536a2bb9ef3015040ffe5e5880561a49b9e3899c7454f",
+    "src/storage.py": "dc65575aff924f84963eb5de6d693997d4ea1a7a1b1bff99dddfd85437269f10",
+    "src/research_storage.py": "d8c77e128606d487c8105618e05b492c2bea239323065fff7427d35964236fca",
+    "src/research_ui.py": "a458b94762ef909694d360689c6b0c2cbe4e9a55b3071628781ccdbcd9f0437f",
+    "src/ocaml_native.py": "930666b71407f7adeb4905aa0f57d09e780ead550472299f232241d0acdc45de",
+    "tests/test_ocaml_migration.py": "a45789f4a45b113750530b5ef422e9b0bca0df365c7ad3f182316b8bf13747aa",
+    "tests/test_exchange.py": "84115b3451d9862bf6616680877d069616905636614d53cbfda0291906978acb",
+    "tests/test_research_engine.py": "8a128b63230f517f109b659f8d85526eda7512ac3fd12806b3df3ab723323a6e",
+    "tests/test_dashboard.py": "de9fea0fe1102eb75a6b7525c6a7b141851d2f1e4060165253feee9470fd8a5c",
+    "tests/test_storage_metrics.py": "27bb9f47b897beef8545bd72a387487b39572379da12f464f9b8c4b5447b524a",
+    "tests/test_order_book.py": "43fd7d95d56b9dd412f6dec0069ad87b76b35d1683c8bf16cc03dd5f0faa1289",
+    "tests/test_research_storage.py": "ff7519bcb5640c6844782fd9f31d010901ebec876c321ebc2f5172066ba23df6",
+    "tests/test_simulation.py": "94d06087cab5f145023b648bdf543a2fd58c2148db0375309575272df2be9834"
+  },
+  "python_metrics": [
+    {
+      "file": "market_genesis_rust.py",
+      "lines": 4,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "market_genesis_ocaml.py",
+      "lines": 4,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "setup.py",
+      "lines": 28,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "app.py",
+      "lines": 985,
+      "functions": 12,
+      "broad_except": 4
+    },
+    {
+      "file": "market_genesis_native/__init__.py",
+      "lines": 144,
+      "functions": 14,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/build_ocaml.py",
+      "lines": 22,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/export_mysql_snapshot.py",
+      "lines": 55,
+      "functions": 1,
+      "broad_except": 1
+    },
+    {
+      "file": "scripts/verify_native_reference.py",
+      "lines": 65,
+      "functions": 1,
+      "broad_except": 1
+    },
+    {
+      "file": "scripts/migration_benchmark.py",
+      "lines": 121,
+      "functions": 5,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/verify_reproduction.py",
+      "lines": 61,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "scripts/rust_reference.py",
+      "lines": 36,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "src/simulation.py",
+      "lines": 571,
+      "functions": 36,
+      "broad_except": 0
+    },
+    {
+      "file": "src/research_metrics.py",
+      "lines": 141,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/metrics.py",
+      "lines": 263,
+      "functions": 12,
+      "broad_except": 0
+    },
+    {
+      "file": "src/benchmark.py",
+      "lines": 146,
+      "functions": 4,
+      "broad_except": 0
+    },
+    {
+      "file": "src/exchange.py",
+      "lines": 368,
+      "functions": 25,
+      "broad_except": 1
+    },
+    {
+      "file": "src/__init__.py",
+      "lines": 33,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "src/agents.py",
+      "lines": 578,
+      "functions": 26,
+      "broad_except": 0
+    },
+    {
+      "file": "src/order_book.py",
+      "lines": 596,
+      "functions": 43,
+      "broad_except": 0
+    },
+    {
+      "file": "src/backends.py",
+      "lines": 117,
+      "functions": 13,
+      "broad_except": 0
+    },
+    {
+      "file": "src/experiments.py",
+      "lines": 252,
+      "functions": 7,
+      "broad_except": 0
+    },
+    {
+      "file": "src/storage.py",
+      "lines": 307,
+      "functions": 9,
+      "broad_except": 0
+    },
+    {
+      "file": "src/research_storage.py",
+      "lines": 157,
+      "functions": 8,
+      "broad_except": 2
+    },
+    {
+      "file": "src/research_ui.py",
+      "lines": 86,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "src/ocaml_native.py",
+      "lines": 4,
+      "functions": 0,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_ocaml_migration.py",
+      "lines": 125,
+      "functions": 10,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_exchange.py",
+      "lines": 140,
+      "functions": 8,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_research_engine.py",
+      "lines": 246,
+      "functions": 18,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_dashboard.py",
+      "lines": 23,
+      "functions": 1,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_storage_metrics.py",
+      "lines": 71,
+      "functions": 3,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_order_book.py",
+      "lines": 205,
+      "functions": 12,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_research_storage.py",
+      "lines": 100,
+      "functions": 6,
+      "broad_except": 0
+    },
+    {
+      "file": "tests/test_simulation.py",
+      "lines": 214,
+      "functions": 10,
+      "broad_except": 0
+    }
+  ],
+  "duplicate_function_bodies": [
+    [
+      "src/agents.py:395:_intent",
+      "src/agents.py:467:_intent"
+    ]
+  ]
+}

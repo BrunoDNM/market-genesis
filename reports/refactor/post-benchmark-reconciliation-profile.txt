@@ -1,0 +1,33 @@
+         203614 function calls in 0.131 seconds
+
+   Ordered by: cumulative time
+   List reduced from 28 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.131    0.131 benchmark_refactor.py:104(reconciliation)
+       10    0.027    0.003    0.131    0.013 exchange.py:320(check_global_invariants)
+       10    0.020    0.002    0.093    0.009 backends.py:101(check_invariants)
+    50000    0.027    0.000    0.048    0.000 order_book.py:144(is_active)
+       10    0.000    0.000    0.024    0.002 __init__.py:143(check_invariants)
+       10    0.024    0.002    0.024    0.002 __init__.py:97(_call)
+   100000    0.020    0.000    0.020    0.000 order_book.py:140(remaining_quantity)
+    50000    0.011    0.000    0.011    0.000 order_book.py:40(is_active)
+       33    0.000    0.000    0.001    0.000 {built-in method builtins.sum}
+       10    0.001    0.000    0.001    0.000 order_book.py:300(orders)
+       10    0.000    0.000    0.000    0.000 order_book.py:304(active_orders)
+     1000    0.000    0.000    0.000    0.000 exchange.py:300(_assert_agent_invariants)
+       11    0.000    0.000    0.000    0.000 exchange.py:311(total_cash)
+       11    0.000    0.000    0.000    0.000 exchange.py:314(total_inventory)
+     1111    0.000    0.000    0.000    0.000 exchange.py:312(<genexpr>)
+     1111    0.000    0.000    0.000    0.000 exchange.py:315(<genexpr>)
+       20    0.000    0.000    0.000    0.000 {built-in method fromkeys}
+       10    0.000    0.000    0.000    0.000 __init__.py:524(string_at)
+       83    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 exchange.py:317(total_reserved_cash)
+      101    0.000    0.000    0.000    0.000 exchange.py:318(<genexpr>)
+       10    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+       10    0.000    0.000    0.000    0.000 {method 'decode' of 'bytes' objects}
+       10    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+
+

@@ -1,0 +1,6 @@
+EXPLAIN
+-> Limit: 1000 row(s)  (cost=0.35 rows=1)\n    -> Index lookup on research_forecasts using PRIMARY (experiment_id = 'test')  (cost=0.35 rows=1)\n
+EXPLAIN
+-> Index lookup on research_metrics using PRIMARY (experiment_id = 'test', metric_type = 'metrics')  (cost=0.35 rows=1)\n
+EXPLAIN
+-> Index lookup on research_runs using experiment_id (experiment_id = 'test')  (cost=0.35 rows=1)\n

@@ -1,0 +1,45 @@
+name: Market invariants
+on: [push, pull_request]
+jobs:
+  correctness:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: test-only-password
+          MYSQL_DATABASE: market_genesis_test
+        ports: ["3306:3306"]
+        options: --health-cmd="mysqladmin ping -ptest-only-password" --health-interval=10s --health-timeout=5s --health-retries=10
+    env:
+      MARKET_GENESIS_MYSQL_TEST: "1"
+      MG_MYSQL_USER: root
+      MG_MYSQL_PASSWORD: test-only-password
+      MG_MYSQL_DATABASE: market_genesis_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: ocaml/setup-ocaml@v3
+        with:
+          ocaml-compiler: "5.3.0"
+      - run: opam install ./ocaml/market_genesis_engine.opam --deps-only --with-test --locked -y
+      - run: python -m venv .venv
+      - run: .venv/bin/pip install -r requirements-research.txt
+      - run: make build test lint
+      - run: .venv/bin/pip wheel --no-deps . --wheel-dir dist
+  macos:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: ocaml/setup-ocaml@v3
+        with:
+          ocaml-compiler: "5.3.0"
+      - run: opam install ./ocaml/market_genesis_engine.opam --deps-only --with-test --locked -y
+      - run: python -m venv .venv
+      - run: .venv/bin/pip install -r requirements-research.txt
+      - run: make build test lint

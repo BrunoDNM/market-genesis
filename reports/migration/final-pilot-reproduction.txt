@@ -1,0 +1,14 @@
+zi_only: python matches persisted ocaml episode exactly
+trend_02: python matches persisted ocaml episode exactly
+trend_04: python matches persisted ocaml episode exactly
+trend_08: python matches persisted ocaml episode exactly
+makers_02: python matches persisted ocaml episode exactly
+makers_04: python matches persisted ocaml episode exactly
+fundamental_control: python matches persisted ocaml episode exactly
+negative_shock: python matches persisted ocaml episode exactly
+latency_03: python matches persisted ocaml episode exactly
+latency_08: python matches persisted ocaml episode exactly
+low_liquidity: python matches persisted ocaml episode exactly
+trend_rate_0.5: python matches persisted ocaml episode exactly
+trend_rate_2.0: python matches persisted ocaml episode exactly
+noise_04: python matches persisted ocaml episode exactly

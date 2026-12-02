@@ -1,0 +1,33 @@
+         336229 function calls (336181 primitive calls) in 0.107 seconds
+
+   Ordered by: cumulative time
+   List reduced from 209 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.108    0.108 benchmark_refactor.py:87(episode)
+        1    0.000    0.000    0.106    0.106 simulation.py:341(run_to_end)
+        1    0.003    0.003    0.106    0.106 simulation.py:282(run_events)
+     1001    0.021    0.000    0.057    0.000 simulation.py:458(_record_snapshot)
+      574    0.001    0.000    0.027    0.000 simulation.py:373(_execute_decision)
+      413    0.001    0.000    0.024    0.000 exchange.py:121(place_order)
+      413    0.001    0.000    0.018    0.000 backends.py:62(place_limit_order)
+     1001    0.001    0.000    0.018    0.000 backends.py:92(depth)
+      509    0.002    0.000    0.012    0.000 backends.py:38(_consume)
+     1512    0.010    0.000    0.011    0.000 __init__.py:95(_call)
+     1510    0.001    0.000    0.011    0.000 __init__.py:299(loads)
+     1510    0.001    0.000    0.010    0.000 decoder.py:333(decode)
+     1001    0.001    0.000    0.008    0.000 __init__.py:134(depth)
+     6600    0.002    0.000    0.008    0.000 order_book.py:85(positive_int)
+     1510    0.008    0.000    0.008    0.000 decoder.py:344(raw_decode)
+    21875    0.003    0.000    0.007    0.000 {built-in method builtins.isinstance}
+      451    0.002    0.000    0.006    0.000 simulation.py:359(_build_context)
+     7108    0.001    0.000    0.005    0.000 <frozen abc>:117(__instancecheck__)
+    40040    0.004    0.000    0.004    0.000 agents.py:146(equity)
+      413    0.001    0.000    0.004    0.000 order_book.py:125(__post_init__)
+      413    0.000    0.000    0.004    0.000 __init__.py:121(_submit_validated)
+     2483    0.002    0.000    0.004    0.000 {built-in method builtins.sum}
+     7108    0.002    0.000    0.004    0.000 {built-in method _abc._abc_instancecheck}
+      451    0.000    0.000    0.003    0.000 exchange.py:109(get_open_orders)
+      451    0.001    0.000    0.003    0.000 order_book.py:326(get_open_orders)
+
+

@@ -1,0 +1,33 @@
+         311614 function calls in 0.322 seconds
+
+   Ordered by: cumulative time
+   List reduced from 31 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.322    0.322 benchmark_refactor.py:82(reconciliation)
+       10    0.001    0.000    0.321    0.032 exchange.py:327(check_global_invariants)
+     2033    0.004    0.000    0.253    0.000 {built-in method builtins.sum}
+    26000    0.125    0.000    0.127    0.000 exchange.py:346(<genexpr>)
+    26000    0.121    0.000    0.122    0.000 exchange.py:355(<genexpr>)
+       10    0.008    0.001    0.032    0.003 backends.py:95(check_invariants)
+     2010    0.030    0.000    0.030    0.000 order_book.py:306(active_orders)
+    50000    0.008    0.000    0.015    0.000 order_book.py:144(is_active)
+       10    0.000    0.000    0.009    0.001 __init__.py:140(check_invariants)
+       10    0.009    0.001    0.009    0.001 __init__.py:95(_call)
+   100000    0.006    0.000    0.006    0.000 order_book.py:140(remaining_quantity)
+       10    0.002    0.000    0.006    0.001 {built-in method builtins.any}
+    50010    0.004    0.000    0.004    0.000 exchange.py:364(<genexpr>)
+    50000    0.003    0.000    0.003    0.000 order_book.py:40(is_active)
+       10    0.000    0.000    0.000    0.000 order_book.py:302(orders)
+     2083    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+     1000    0.000    0.000    0.000    0.000 exchange.py:307(_assert_agent_invariants)
+       11    0.000    0.000    0.000    0.000 exchange.py:318(total_cash)
+       11    0.000    0.000    0.000    0.000 exchange.py:321(total_inventory)
+     1111    0.000    0.000    0.000    0.000 exchange.py:319(<genexpr>)
+     1111    0.000    0.000    0.000    0.000 exchange.py:322(<genexpr>)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 exchange.py:324(total_reserved_cash)
+       10    0.000    0.000    0.000    0.000 __init__.py:524(string_at)
+       10    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+
+

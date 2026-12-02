@@ -1,0 +1,88 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "source_sha256": "2dfa13732f070d7e8be6ae649a796fed600889c2901555963300397ceee995d2",
+  "seed": 8731,
+  "repetitions": 7,
+  "scope": "Matching through public Python API, incremental PyO3 serialization, event logging enabled; no accounting, agents or IO in timed region",
+  "workloads": [
+    {
+      "name": "shallow",
+      "initial_levels_per_side": 10,
+      "commands": 5020,
+      "command_sha256": "0f0daf27b3db150c5d74aefc3eec31a48829fe886ca22a2b03577b3ba2316f08",
+      "equivalence_sha256": "0b7c9d8a8caf4215a5b4822cecd1ce3f9c268225a3e3d0f49f02890e42b51a76",
+      "seconds": {
+        "python": [
+          0.036486875,
+          0.036506125,
+          0.036309542,
+          0.038529375,
+          0.03867975,
+          0.038381167,
+          0.038163708
+        ],
+        "rust": [
+          0.083614125,
+          0.0828985,
+          0.088731167,
+          0.087190833,
+          0.0919455,
+          0.0873135,
+          0.086503292
+        ]
+      },
+      "python_median_seconds": 0.038163708,
+      "rust_median_seconds": 0.087190833,
+      "paired_speedup": {
+        "n": 7,
+        "mean": 0.43275589732390524,
+        "ci_low": 0.42373637827073385,
+        "ci_high": 0.4403655603301663
+      },
+      "ops_per_second": {
+        "python": 131538.58110433086,
+        "rust": 57574.85996262933
+      }
+    },
+    {
+      "name": "deep",
+      "initial_levels_per_side": 1000,
+      "commands": 7000,
+      "command_sha256": "88bfef27b02c6102a1177aaa954fa0a0262427efff3b4f5e1f8610a64dc29f55",
+      "equivalence_sha256": "e81b83298eaa9ba5a6be7fbad51ebb06d7dbb70ffa9c35268a8d0dd0df9097a2",
+      "seconds": {
+        "python": [
+          0.132441416,
+          0.131907833,
+          0.127730708,
+          0.124645667,
+          0.124690083,
+          0.1257415,
+          0.130094708
+        ],
+        "rust": [
+          0.116705958,
+          0.114648584,
+          0.110951875,
+          0.110802416,
+          0.110517625,
+          0.110452916,
+          0.110494208
+        ]
+      },
+      "python_median_seconds": 0.127730708,
+      "rust_median_seconds": 0.110802416,
+      "paired_speedup": {
+        "n": 7,
+        "mean": 1.143653808304315,
+        "ci_low": 1.1325039879990775,
+        "ci_high": 1.1573249860064778
+      },
+      "ops_per_second": {
+        "python": 54802.796520943106,
+        "rust": 63175.51776127336
+      }
+    }
+  ]
+}

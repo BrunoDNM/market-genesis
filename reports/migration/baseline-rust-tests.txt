@@ -1,0 +1,15 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.34s
+     Running unittests src/lib.rs (rust/target/debug/deps/market_genesis_rust-ea40e9324bd69978)
+
+running 2 tests
+test tests::stp_is_atomic_and_market_never_rests ... ok
+test tests::fifo_partial_ioc_and_cancel ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests market_genesis_rust
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,11 @@
+{
+  "mysql_version": "26.10.0",
+  "rows_copied": {
+    "research_experiments": 1,
+    "research_runs": 168,
+    "research_trades": 191204,
+    "research_aggregates": 1
+  },
+  "foreign_key_check": "passed",
+  "transaction_rollback_tests": "see reports/test_results.txt"
+}

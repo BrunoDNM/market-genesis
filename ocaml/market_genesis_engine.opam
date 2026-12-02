@@ -1,0 +1,13 @@
+opam-version: "2.0"
+synopsis: "Deterministic integer-tick Market Genesis matching engine"
+maintainer: "Market Genesis maintainers"
+authors: ["Market Genesis contributors"]
+build: [["dune" "build" "-p" name "-j" jobs]]
+run-test: [["dune" "runtest" "-p" name "-j" jobs]]
+depends: [
+  "ocaml" {>= "5.3" & < "6.0"}
+  "dune" {= "3.17.2"}
+  "yojson" {= "2.2.2"}
+  "alcotest" {with-test & = "1.8.0"}
+  "qcheck" {with-test & = "0.25"}
+]

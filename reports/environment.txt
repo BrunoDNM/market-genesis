@@ -1,0 +1,15 @@
+Client date: 2026-11-05 America/Sao_Paulo
+Python: 3.12.14
+Platform: macOS-27.0.1-arm64-arm-64bit
+rustc 1.90.0 (1159e78c4 2025-09-14)
+cargo 1.90.0 (840b83a10 2025-07-30)
+market-genesis-engine 0.2.0
+maturin 1.16.0
+numpy 2.5.4
+pandas 2.3.3
+pyarrow 26.0.1
+matplotlib 3.11.2
+PyMySQL 1.2.3
+streamlit 1.66.1
+pytest 8.4.2
+ruff 0.17.4

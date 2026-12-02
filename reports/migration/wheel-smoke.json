@@ -1,0 +1,15 @@
+{
+  "package": "0.3.0",
+  "legacy_import_uses_ocaml": true,
+  "native_matching": true,
+  "installed_distributions": [
+    "market-genesis-engine"
+  ],
+  "module": "market_genesis_native",
+  "native_build": {
+    "ocaml": "5.3.0",
+    "dune": "3.17.2",
+    "abi": 1,
+    "library_sha256": "0bc945aee5bf2abe4d2d046a9ad3cb77d8c26d6a14977566465afd62430069c9"
+  }
+}

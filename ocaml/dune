@@ -1,0 +1,18 @@
+(executable
+ (name bridge)
+ (modules bridge)
+ (libraries market_engine yojson threads)
+ (modes (native object))
+ (link_flags -linkall -runtime-variant _pic))
+
+(rule
+ (targets libmarket_genesis_ocaml.so)
+ (deps bridge.exe.o ffi.c)
+ (action
+  (run cc -shared -fPIC -O2 -pthread -I %{ocaml_where}
+   ffi.c bridge.exe.o -o %{targets} -lm -ldl)))
+
+(install
+ (package market_genesis_engine)
+ (section lib)
+ (files libmarket_genesis_ocaml.so))

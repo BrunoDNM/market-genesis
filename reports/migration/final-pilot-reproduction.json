@@ -1,0 +1,156 @@
+{
+  "experiment_id": "291e8a2dd2421f1ca104f242777d3ca5f06413d2e19aab25cddac1f94f8f2041",
+  "source_sha256": "26ec898da1c4bd49545f1eb39a61bac4d92450fd7a16d807ee4d7007be00e2da",
+  "original_source_sha256": "26ec898da1c4bd49545f1eb39a61bac4d92450fd7a16d807ee4d7007be00e2da",
+  "engine": "python",
+  "source_change_authorized": false,
+  "compared": [
+    "orders",
+    "trades",
+    "events",
+    "market",
+    "equity"
+  ],
+  "comparisons": [
+    {
+      "scenario": "zi_only",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "zi_only",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "trend_02",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "trend_02",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "trend_04",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "trend_04",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "trend_08",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "trend_08",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "makers_02",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "makers_02",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "makers_04",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "makers_04",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "fundamental_control",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "fundamental_control",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "negative_shock",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "negative_shock",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "latency_03",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "latency_03",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "latency_08",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "latency_08",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "low_liquidity",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "low_liquidity",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "trend_rate_0.5",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "trend_rate_0.5",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "trend_rate_2.0",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "trend_rate_2.0",
+      "seed": 1,
+      "equal": true
+    },
+    {
+      "scenario": "noise_04",
+      "seed": 0,
+      "equal": true
+    },
+    {
+      "scenario": "noise_04",
+      "seed": 1,
+      "equal": true
+    }
+  ]
+}

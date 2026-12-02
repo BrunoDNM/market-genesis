@@ -1,0 +1,6 @@
+include market_genesis_ocaml.py market_genesis_rust.py
+include scripts/build_ocaml.py scripts/ocaml.sh
+recursive-include ocaml *.ml *.mli *.c *.opam *.locked dune dune-project
+prune ocaml/_build
+exclude market_genesis_native/libmarket_genesis_ocaml.so
+exclude market_genesis_native/ocaml_build.json

@@ -1,0 +1,30 @@
+{
+  "original_data_and_research_artifacts_verified": 2083,
+  "artifact_changes": [],
+  "modified_or_replaced_sources_and_docs": [
+    "market_genesis_rust.py",
+    "Makefile",
+    "README.md",
+    "market_genesis_ocaml.py",
+    "setup.py",
+    ".gitignore",
+    "market_genesis_native/__init__.py",
+    "scripts/build_ocaml.py",
+    "scripts/verify_native_reference.py",
+    "scripts/migration_benchmark.py",
+    "scripts/verify_reproduction.py",
+    "scripts/rust_reference.py",
+    "src/simulation.py",
+    "src/benchmark.py",
+    "src/exchange.py",
+    "src/agents.py",
+    "src/order_book.py",
+    "src/backends.py",
+    "src/ocaml_native.py",
+    "tests/test_ocaml_migration.py",
+    "tests/test_research_engine.py"
+  ],
+  "final_source_sha256": "35fc15599266e5475c7074a7efae9ca39767b24c30da376a76586d732876cd7a",
+  "benchmark_results_equal_original": true,
+  "disposable_mysql_stopped": true
+}

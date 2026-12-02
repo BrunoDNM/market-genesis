@@ -1,0 +1,6 @@
+sh scripts/dev.sh python -c 'from market_genesis_ocaml import Book; Book().check_invariants()'
+sh scripts/dev.sh python -m pytest -q
+........................................................................ [ 65%]
+......................................                                   [100%]
+110 passed in 18.57s
+sh scripts/ocaml.sh dune runtest

@@ -1,0 +1,33 @@
+         320741 function calls (320693 primitive calls) in 0.226 seconds
+
+   Ordered by: cumulative time
+   List reduced from 205 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.229    0.229 benchmark_refactor.py:113(episode)
+        1    0.000    0.000    0.224    0.224 simulation.py:337(run_to_end)
+        1    0.007    0.007    0.224    0.224 simulation.py:278(run_events)
+     1001    0.045    0.000    0.121    0.000 simulation.py:452(_record_snapshot)
+      574    0.002    0.000    0.060    0.000 simulation.py:369(_execute_decision)
+      413    0.003    0.000    0.052    0.000 exchange.py:117(place_order)
+      413    0.002    0.000    0.040    0.000 backends.py:64(place_limit_order)
+     1001    0.002    0.000    0.039    0.000 backends.py:98(depth)
+      509    0.004    0.000    0.027    0.000 backends.py:40(_consume)
+     1512    0.022    0.000    0.025    0.000 __init__.py:97(_call)
+     1510    0.002    0.000    0.023    0.000 __init__.py:299(loads)
+     1510    0.003    0.000    0.021    0.000 decoder.py:333(decode)
+     1001    0.001    0.000    0.018    0.000 __init__.py:137(depth)
+     6600    0.004    0.000    0.018    0.000 order_book.py:85(positive_int)
+    21875    0.006    0.000    0.016    0.000 {built-in method builtins.isinstance}
+     1510    0.016    0.000    0.016    0.000 decoder.py:344(raw_decode)
+      451    0.005    0.000    0.013    0.000 simulation.py:355(_build_context)
+     7108    0.002    0.000    0.010    0.000 <frozen abc>:117(__instancecheck__)
+    40040    0.009    0.000    0.009    0.000 agents.py:144(equity)
+      413    0.002    0.000    0.009    0.000 order_book.py:125(__post_init__)
+      413    0.001    0.000    0.009    0.000 __init__.py:124(_submit_validated)
+     7108    0.003    0.000    0.008    0.000 {built-in method _abc._abc_instancecheck}
+     2403    0.004    0.000    0.007    0.000 {built-in method builtins.sum}
+      136    0.000    0.000    0.006    0.000 exchange.py:257(cancel_order)
+      471    0.002    0.000    0.005    0.000 simulation.py:234(_schedule_agent)
+
+

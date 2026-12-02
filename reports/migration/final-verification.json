@@ -1,0 +1,10 @@
+{
+  "source_sha256": "26ec898da1c4bd49545f1eb39a61bac4d92450fd7a16d807ee4d7007be00e2da",
+  "artifacts_match_final_source": true,
+  "protected_artifacts": 1352,
+  "active_rust_build_removed": true,
+  "source_and_wheel_contents_verified": true,
+  "installed_environment_upgraded": true,
+  "maturin_removed": true,
+  "disposable_mysql_stopped": true
+}

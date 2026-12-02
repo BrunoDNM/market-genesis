@@ -1,0 +1,5 @@
+{
+  "sha256": "9798cdf201215bff937d28356d2c560f21ad9ff9f24ea79b4cacb8adda878c84",
+  "reference_cache": ".toolchain/reference/market_genesis_rust.cpython-312-darwin.so",
+  "production_dependency": false
+}

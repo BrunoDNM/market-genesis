@@ -1,0 +1,12 @@
+Testing `Market Genesis OCaml'.
+This run has ID `RJPUFDC1'.
+
+  [OK]          matching            0   FIFO / partial / cancel.
+  [OK]          matching            1   atomic STP / IOC.
+  [OK]          matching            2   invalid / maximum exact domain.
+  [OK]          matching            3   authorized middle cancellation.
+  [OK]          matching            4   immutable execution results.
+  [OK]          properties          0   200 seeded arbitrary streams.
+
+Full test results in `~/Desktop/UCAS/Market Genesis/ocaml/_build/default/test/_build/_tests/Market Genesis OCaml'.
+Test Successful in 0.238s. 6 tests run.

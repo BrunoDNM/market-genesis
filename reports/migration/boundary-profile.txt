@@ -1,0 +1,56 @@
+
+rust-reference (diagnostic instrumented pass; not benchmark timing)
+         533237 function calls (533170 primitive calls) in 0.178 seconds
+
+   Ordered by: internal time
+   List reduced from 263 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     4254    0.028    0.000    0.028    0.000 {method 'submit' of 'builtins.Book' objects}
+     5020    0.019    0.000    0.019    0.000 decoder.py:344(raw_decode)
+     5020    0.017    0.000    0.113    0.000 backends.py:37(_consume)
+   121005    0.013    0.000    0.040    0.000 {built-in method builtins.isinstance}
+    45084    0.012    0.000    0.050    0.000 order_book.py:85(positive_int)
+    45084    0.009    0.000    0.021    0.000 {built-in method _abc._abc_instancecheck}
+     4254    0.007    0.000    0.039    0.000 order_book.py:125(__post_init__)
+     4254    0.007    0.000    0.164    0.000 backends.py:61(place_limit_order)
+    45084    0.006    0.000    0.012    0.000 <frozen abc>:121(__subclasscheck__)
+    45084    0.006    0.000    0.006    0.000 {built-in method _abc._abc_subclasscheck}
+    45084    0.006    0.000    0.027    0.000 <frozen abc>:117(__instancecheck__)
+     5020    0.004    0.000    0.027    0.000 decoder.py:333(decode)
+    16301    0.004    0.000    0.006    0.000 enum.py:720(__call__)
+     2763    0.003    0.000    0.019    0.000 <string>:2(__init__)
+     8508    0.003    0.000    0.007    0.000 order_book.py:76(coerce_side)
+     8508    0.003    0.000    0.005    0.000 order_book.py:99(_validate_agent_id)
+     2763    0.003    0.000    0.016    0.000 order_book.py:184(__post_init__)
+      766    0.003    0.000    0.003    0.000 {method 'cancel' of 'builtins.Book' objects}
+
+
+
+ocaml (diagnostic instrumented pass; not benchmark timing)
+         642331 function calls in 0.210 seconds
+
+   Ordered by: internal time
+   List reduced from 108 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     5020    0.033    0.000    0.038    0.000 __init__.py:95(_call)
+     5021    0.020    0.000    0.020    0.000 decoder.py:344(raw_decode)
+     5020    0.017    0.000    0.116    0.000 backends.py:37(_consume)
+   140047    0.015    0.000    0.042    0.000 {built-in method builtins.isinstance}
+    45084    0.013    0.000    0.051    0.000 order_book.py:85(positive_int)
+    45084    0.009    0.000    0.021    0.000 {built-in method _abc._abc_instancecheck}
+     4254    0.007    0.000    0.041    0.000 order_book.py:125(__post_init__)
+     4254    0.007    0.000    0.051    0.000 __init__.py:111(submit)
+     4254    0.007    0.000    0.190    0.000 backends.py:61(place_limit_order)
+    45084    0.007    0.000    0.007    0.000 {built-in method _abc._abc_subclasscheck}
+    45084    0.006    0.000    0.027    0.000 <frozen abc>:117(__instancecheck__)
+    45084    0.006    0.000    0.012    0.000 <frozen abc>:121(__subclasscheck__)
+     5021    0.004    0.000    0.027    0.000 decoder.py:333(decode)
+    10806    0.004    0.000    0.007    0.000 __init__.py:61(_text)
+    16291    0.004    0.000    0.006    0.000 enum.py:720(__call__)
+     2763    0.003    0.000    0.019    0.000 <string>:2(__init__)
+     8508    0.003    0.000    0.008    0.000 order_book.py:76(coerce_side)
+        1    0.003    0.003    0.003    0.003 {built-in method _ctypes.dlopen}
+
+

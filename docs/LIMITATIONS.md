@@ -1,0 +1,18 @@
+# Limitações e interpretação
+
+- Agentes são regras matemáticas simples. Não representam cognição, preferências ou comportamento humano real. Não há calibração empírica nem dados de uma bolsa real.
+- Resultados dependem de parâmetros, inicialização, discretização, restrições de capital, política STP, composição e mecanismo de cancelamento. Não são evidência sobre magnitude de efeitos em mercados reais.
+- Ativo único, sem dividendos, financiamento, descoberta, agentes institucionais, informação privada, taxas, leilões ou múltiplas venues. O fundamental é exógeno e observável pelos fundamentalistas.
+- Piso de preço 1, tick discreto e lotes inteiros afetam caudas e dinâmicas próximas do piso. Trend followers podem produzir preços extremos endógenos; isso não comprova bolhas/crashes econômicos. Não há mecanismo que desenhe essas trajetórias.
+- Sem dívida, falência por patrimônio negativo é estruturalmente excluída. O monitor separa insolvência e incapacidade momentânea de operar. Não há default, recuperação judicial ou liquidação forçada.
+- Latências são determinísticas por cenário, com relógio inteiro e engine sequencial. Não representam distribuição de atrasos de rede ou concorrência de CPU. Decisões simultâneas têm desempate explícito e podem gerar assimetria de ordenação.
+- Cotações de maker são decisões em lote, processadas em sequência; cancelamentos e novas cotações em trânsito não são um replace atômico. Ordens novas podem ser rejeitadas por reservas ou self-trading quando cotações antigas ainda não foram canceladas.
+- IOC usa reserva conservadora pelo preço de proteção e quantidade solicitada. Uma política de reserva pela profundidade executável teria comportamento distinto em compras com pouco caixa.
+- O último trade carregado em grade inclui retornos zero em períodos sem negociação. Spread condicionado pode parecer menor ao perder observações em períodos ilíquidos; sempre analisar junto à fração bilateral. Profundidade em todo o livro inclui liquidez distante do preço.
+- ACF lag 1 e curtose em amostras curtas são instáveis. Clustering é um diagnóstico de associação temporal, não uma conclusão obtida por um único coeficiente. Não se estima expoente de cauda sem evidência/amostra adequada.
+- Impacto registrado é imediato e descritivo; não estima resposta causal permanente nem controla informação contida no fluxo. O sweep hipotético assume livro estático.
+- Piloto com 12 seeds e horizonte 300 é exploratório. IC percentil não tem garantia de cobertura exata nesse tamanho e não corrige múltiplas comparações. Mais seeds não substituem validação de modelo, horizontes e parâmetros.
+- OCaml usa mapas ordenados e filas encadeadas; a ponte C/ctypes, JSON e o espelhamento de objetos impõem custo. Os benchmarks incluem esse custo; livros rasos podem favorecer Python. Não mede rede, produção, latência p99 ou vazão concorrente. Cancelamento nativo usa remoção encadeada O(1) no nível e O(log L) se o nível fica vazio; a referência Python continua linear no nível.
+- Matching e carteira são determinísticos no mesmo ambiente, mas sinais Gaussianos e métricas usam floating point. Dependências e versão devem ser preservadas para reprodução. Os testes de igualdade não são uma prova formal para todas as entradas possíveis.
+- Parquet reduz espaço, mas o episódio acumula históricos em memória. Não há garantia de uso constante de memória, recuperação automática de falha ou replay completo de mensagens em trânsito. SQL e arquivos não possuem commit distribuído.
+- Dashboard interativo mantém SQLite legado; MySQL indexa experimentos científicos. PHP não foi implementado porque não havia interface PHP a reaproveitar. RL permanece fora do escopo até uma validação clássica mais extensa.

@@ -1,0 +1,19 @@
+         1005602 function calls in 0.392 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.392    0.392 benchmark_refactor.py:99(best_orders)
+      400    0.002    0.000    0.391    0.001 {built-in method builtins.min}
+      200    0.000    0.000    0.196    0.001 backends.py:84(get_best_bid_order)
+      200    0.000    0.000    0.195    0.001 backends.py:91(get_best_ask_order)
+     1200    0.147    0.000    0.195    0.000 backends.py:86(<genexpr>)
+     1200    0.146    0.000    0.194    0.000 backends.py:93(<genexpr>)
+   500000    0.048    0.000    0.048    0.000 backends.py:36(best_ask)
+   500000    0.048    0.000    0.048    0.000 backends.py:32(best_bid)
+      400    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+     1000    0.000    0.000    0.000    0.000 backends.py:87(<lambda>)
+     1000    0.000    0.000    0.000    0.000 backends.py:94(<lambda>)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+
+

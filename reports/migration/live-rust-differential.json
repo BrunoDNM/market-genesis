@@ -1,0 +1,6 @@
+{
+  "native_deltas_exact": true,
+  "commands": 2800,
+  "invalid_operation_exception_types_equal": 10,
+  "note": "Original .so loaded by file path; production rust alias is not used"
+}

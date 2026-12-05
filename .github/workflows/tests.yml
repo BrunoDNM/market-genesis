@@ -30,7 +30,7 @@ jobs:
       - run: make build test lint
       - run: .venv/bin/pip wheel --no-deps . --wheel-dir dist
   macos:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
